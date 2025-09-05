@@ -1,0 +1,56 @@
+Build a full-stack cross-platform mobile application similar to IndiaMart with dual login functionality (Customer & Vendor).  
+The app should have the following requirements:  
+
+1. *Authentication & User Roles*
+   - Dual login option at start: "Customer" or "Vendor".
+   - Customer and Vendor have separate dashboards.
+   - Authentication using email/phone number + OTP (Firebase Authentication).
+   - User profile management (name, email, phone, company details for vendors).
+
+2. *Customer Features*
+   - Search bar to find products/services/vendors.
+   - Categories & sub-categories listing.
+   - Product details page with description, price, vendor info, and contact options.
+   - Option to send enquiry/quotation request to vendors.
+   - Save favorite products/vendors.
+   - In-app chat with vendors (Firebase Realtime DB or Firestore).
+   - Order/request history.
+
+3. *Vendor Features*
+   - Vendor dashboard to manage products/services.
+   - Add/Edit/Delete products with images, price, description, category.
+   - Manage enquiries & chat with customers.
+   - Analytics: number of enquiries, top products, customer reach.
+   - Profile customization (business logo, address, GST, PAN optional).
+
+4. *Common Features*
+   - Modern UI/UX with clean navigation (bottom tab bar for customers, side drawer for vendors).
+   - Push notifications (Firebase Cloud Messaging) for new enquiries & updates.
+   - Admin panel (web-based or inside app) to monitor users, vendors, and reported content.
+   - Dark mode support.
+   - Multi-language support (at least English + 1 regional language).
+
+5. *Tech Stack*
+   - Frontend: Flutter (cross-platform) or React Native.
+   - Backend: Firebase (Authentication, Firestore, Storage, FCM).
+   - Hosting: Firebase Hosting / Google Cloud.
+   - Deployment: Android (AAB/APK) and iOS (IPA).
+
+6. *UI/UX Requirements*
+   - Dual login splash screen → Choose Customer/Vendor.
+   - Customer dashboard → "Search", "Categories", "Saved", "Enquiries".
+   - Vendor dashboard → "My Products", "Enquiries", "Analytics", "Profile".
+   - Consistent theme with rounded cards, soft shadows, minimal design.
+   - Use modern fonts and icons.
+
+7. *Release-Ready Features*
+   - App icons, splash screen.
+   - Privacy policy & terms page link.
+   - Version control (GitHub repository).
+   - Ready for Google Play Store & Apple App Store submission.
+
+Deliver the code with:  
+- Full frontend code.  
+- Firebase backend integration.  
+- Example product & vendor data (seed data).  
+- Documentation on setup, build, and deployment steps.
